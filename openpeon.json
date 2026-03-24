@@ -1,0 +1,232 @@
+{
+  "cesp_version": "1.0",
+  "name": "wrecking_ball",
+  "display_name": "Wrecking Ball (Overwatch)",
+  "version": "1.0.0",
+  "author": {
+    "name": "wahidfaird",
+    "github": "wahidfaird"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/weapons_operational_grapple_primed_hamster_pumped.ogg",
+          "label": "Weapons operational. Grapple primed. Hamster pumped.",
+          "sha256": "d9ce2836f46ca7b64ad418398ad96c5486f2debf475eb73a26638ea8eb600990"
+        },
+        {
+          "file": "sounds/mission_started_moving_out.ogg",
+          "label": "Mission started. Moving out.",
+          "sha256": "43501154b54f0ee134cb41aabf7ddba7b80bcc90d48f38b2ec24e8bd79bc9d9f"
+        },
+        {
+          "file": "sounds/the_champion_has_returned.ogg",
+          "label": "The champion has returned.",
+          "sha256": "3990f6b4d890b51d6407547600e882b1f60c07532b708628496bdc775a148ed1"
+        },
+        {
+          "file": "sounds/untranslatable_hamster_battle_cry.ogg",
+          "label": "Untranslatable hamster battle cry.",
+          "sha256": "569ce9b18308ed605acd9d843b5d5a3695eeb0c0157eb04f17ff0be2f437950f"
+        },
+        {
+          "file": "sounds/time_for_combat_time_for_victory.ogg",
+          "label": "Time for combat. Time for victory.",
+          "sha256": "bc7bcc13a2d1bcbc08f6606ad5db207fd69270731eeeffcb12e9099f8f5fd446"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/combat_mode_engaged.ogg",
+          "label": "Combat mode engaged.",
+          "sha256": "f23698894bce316ea266608a821d9fd9ff8243cabeb1e9423457a566b8bb7997"
+        },
+        {
+          "file": "sounds/calculating_trajectories.ogg",
+          "label": "Calculating trajectories.",
+          "sha256": "4d964225faa5ce4ff16a169b40389e37708816fd79596069170b2c92c7eb9d91"
+        },
+        {
+          "file": "sounds/engaging.ogg",
+          "label": "Engaging.",
+          "sha256": "c8e537d4f4730543f8ed4550b0d5fe6fd38cd23e7307f93de6de9f7fb70f3738"
+        },
+        {
+          "file": "sounds/navigating.ogg",
+          "label": "Navigating.",
+          "sha256": "0a8e118d5937f593bc0085cdcca3159d2447747338075ac300ddc37dec31a4be"
+        },
+        {
+          "file": "sounds/targeting.ogg",
+          "label": "Targeting.",
+          "sha256": "5149277be202719376b7a71dd78c6b2225cb60a780fdbbd66473e3cf868233a4"
+        },
+        {
+          "file": "sounds/scanning_for_targets.ogg",
+          "label": "Scanning for targets.",
+          "sha256": "7b3196a2177f14c70be55f8e0aae69433567e36b28ae88e4228229d56eeefa37"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/repairs_complete.ogg",
+          "label": "Repairs complete.",
+          "sha256": "66b12e1daf6c84aa9f89c29529ddcbed4b908ed03e1b9862474998e958606067"
+        },
+        {
+          "file": "sounds/well_done.ogg",
+          "label": "Well done.",
+          "sha256": "ec26ff7a12176536bb5df2a15ca800857fb438f7d1e672ceaf9c42c808140e1f"
+        },
+        {
+          "file": "sounds/eliminated.ogg",
+          "label": "Eliminated.",
+          "sha256": "b84753500539d34948e5d796493144a26ccbd2daf6392324275f0f0d6f2b7766"
+        },
+        {
+          "file": "sounds/target_terminated.ogg",
+          "label": "Target terminated.",
+          "sha256": "bdeffe4354e56f2461bc6e79d578cb4bae6016cb975970a506bccb153527b9d9"
+        },
+        {
+          "file": "sounds/the_hamster_is_pleased.ogg",
+          "label": "The hamster is pleased.",
+          "sha256": "8dbb31e17bd072d9b775fbd7c9eb6d521309f57f144f8ee78461d1ed4687b2ce"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/system_malfunction.ogg",
+          "label": "System m-m-malfunction.",
+          "sha256": "10ec1c700ba88ea1585a24621cc649526c659a600dc874449738a234028d11bf"
+        },
+        {
+          "file": "sounds/systems_compromised.ogg",
+          "label": "Systems compromised.",
+          "sha256": "ff421f810b01ae44ba15a007979726fbddba7b3ceec6d8e3c049497ad6a59fc3"
+        },
+        {
+          "file": "sounds/hamster_displeasure_rising.ogg",
+          "label": "Hamster displeasure rising.",
+          "sha256": "72fe134863cc9a7c9adcd31da81196c382ebe029ac97e18d4cd563b904fef4a4"
+        },
+        {
+          "file": "sounds/prolific_hamster_cursing_detected.ogg",
+          "label": "Prolific hamster cursing detected.",
+          "sha256": "340a48b6dd39f855f065ce5adaa0856842cf799df97d009a81a79315efc635fa"
+        },
+        {
+          "file": "sounds/frustration_detected.ogg",
+          "label": "Frustration detected.",
+          "sha256": "bf1766f7e2934ce5af1348a95e8502e4c6b1cf09b3b7b17b8292834cb8367b6b"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/assistance_required.ogg",
+          "label": "Assistance required.",
+          "sha256": "dacc31c9912556037c648d90a0f531b4634baaf996b9a6b7f6de246debf33b67"
+        },
+        {
+          "file": "sounds/the_mammal_requires_assistance.ogg",
+          "label": "The mammal requires assistance.",
+          "sha256": "1c21f48f99b643dedf0a712b9e674fda7862d128e692e8457c9d8882046e8d67"
+        },
+        {
+          "file": "sounds/the_hamster_summons_you.ogg",
+          "label": "The hamster summons you.",
+          "sha256": "18e7d7251984f560374d92c32ea12441dcec45da6abd6862559860dbc891ee1b"
+        },
+        {
+          "file": "sounds/come_to_me.ogg",
+          "label": "Come to me.",
+          "sha256": "50a3b452c20259f9b8c2e68797fba09d42cc566eb9974adc62f090182447f50b"
+        },
+        {
+          "file": "sounds/immediate_assistance_needed.ogg",
+          "label": "Immediate assistance needed.",
+          "sha256": "ab00eca14cf1def12e6be3d1189d9fe73351471d6ebdb8f143d35716ff085d49"
+        },
+        {
+          "file": "sounds/healing_required.ogg",
+          "label": "Healing required.",
+          "sha256": "a5009ac8f50ac55eed25098186f72ba28b2bb60ee9296be8f1e8d7c4b6bc9302"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/time_is_running_out.ogg",
+          "label": "Time is running out. So is the hamster's patience.",
+          "sha256": "0c74d2915b0806aff91255367f32de15713b49d6c8e90f75aa3faee2a99dea5d"
+        },
+        {
+          "file": "sounds/hull_integrity_compromised.ogg",
+          "label": "Hull integrity compromised.",
+          "sha256": "d033956aac7f527b12aebda372082de215840a0b54aedcf969d4ad26a1e5ec4a"
+        },
+        {
+          "file": "sounds/odds_of_success_dropping.ogg",
+          "label": "Odds of success dropping.",
+          "sha256": "167f08d4455f18dab317e55619f6f76bdc6210f1b89bf2b54e50bf8e6ab9ff19"
+        },
+        {
+          "file": "sounds/lead_decreasing_not_good.ogg",
+          "label": "Lead decreasing. Not good.",
+          "sha256": "2bc8982926003f71aaac714c6a09122127ffc4220fdefb2eca2d698b69865448"
+        },
+        {
+          "file": "sounds/hamster_does_not_wish_to_fail.ogg",
+          "label": "The hamster does not wish to fail this mission.",
+          "sha256": "7841294e2f2cbe501ba016a5f1b0640db554e1fe8bee3aff3f160a4ba57b5705"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/do_not_speak_to_the_pilot.ogg",
+          "label": "Do not speak to the pilot at this time. He is speed-eating.",
+          "sha256": "9bacc62f6806c709d4372c6bef583a71ed2db37c36d3265103d16f452abe0520"
+        },
+        {
+          "file": "sounds/do_not_disturb.ogg",
+          "label": "Do not disturb.",
+          "sha256": "a252445ca0fed006ea5acd41b9d8e33682c3721cb560cb1f4afdb5053caccb60"
+        },
+        {
+          "file": "sounds/error_profanity_filter_enabled.ogg",
+          "label": "Error. Profanity filter enabled.",
+          "sha256": "244c8c13c0f60fe75ae8b6887118ca27e9cf2854e03b8dc50b08b66ac93bfde9"
+        },
+        {
+          "file": "sounds/this_mission_would_go_smoother.ogg",
+          "label": "This mission would go smoother if everyone had Wrecking Balls.",
+          "sha256": "1b7a77249e843cb4ad5b27afa7b16173b0d0260129cbd3c2d6873bd7271b5f26"
+        },
+        {
+          "file": "sounds/you_are_not_prepared.ogg",
+          "label": "You are not prepared to see Wrecking Ball in action. Hype sequence concluded.",
+          "sha256": "687bc1d29b5195796621cd1d7016ba77cf7bf83b92441f892926c588a562a5c6"
+        },
+        {
+          "file": "sounds/do_not_start_the_mission_okay.ogg",
+          "label": "Do not start the mission yet. The mammal has something in his teeth. Okay, go ahead.",
+          "sha256": "e7633239209964d8dd08b2342558797a1f599edbd27b9171738d9c5059f2387b"
+        }
+      ]
+    }
+  }
+}
